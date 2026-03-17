@@ -1,0 +1,95 @@
+-------------------------
+Table Name: car
+Table Columns: ['OEMName', 'CarName', 'Variant', 'VehicleTypeId', 'TransmissionType', 'arai_mileage', 'city_mileage']
+An example of a single row of Table car is: ['Hindustan Motors', 'Ambassador', 'Classic 2000 DSZ AC PS', 6, 'Manual', 12.8, 9.4]
+-------------------------
+-------------------------
+Table Name: carprice
+Table Columns: ['CarVariantId', 'variant_id', 'ExShowRoomPrice', 'Insurance', 'RTO', 'OnRoadPrice', 'CityId', 'StateId']
+An example of a single row of Table carprice is: ['Skoda Octavia Ambition 1.4 TSI MT', 0, 1599599.0, 0.0, 0.0, 0.0, 42, 6]
+-------------------------
+-------------------------
+Table Name: engine
+Table Columns: ['Displacement', 'MaxPower', 'MaxTorque', 'Year']
+An example of a single row of Table engine is: [1086.0, '62.1bhp@5500rpm', '96.1Nm@3000rpm', 0]
+-------------------------
+-------------------------
+Table Name: carvariantdetail
+Table Columns: ['Tyres', 'Fuel', 'Transmission']
+An example of a single row of Table carvariantdetail is: ['Tubeless Tyres', 'Diesel', 'Automatic']
+-------------------------
+-------------------------
+Table Name: carcolor
+Table Columns: ['ColorName']
+An example of a single row of Table carcolor is: ['Blushing Red']
+-------------------------
+-------------------------
+Table Name: vehicletype
+Table Columns: ['VehicleTypeName']
+An example of a single row of Table vehicletype is: ['Pickup Trucks']
+-------------------------
+-------------------------
+Table Name: carspecification
+Table Columns: ['SeatingCapacity']
+An example of a single row of Table carspecification is: [5.0]
+-------------------------
+-------------------------
+Table Name: carcomfortnconveniencefeatures
+Table Columns: ['CarVariantId', 'PowerSteering', 'PowerWindowsFront', 'PowerWindowsRear', 'AutomaticClimateControl', 'AirQualityControl', 'RemoteTrunkOpener', 'AccessoryPowerOutlet', 'RearSeatCentreArmRest', 'HeatedSeatFront', 'HeatedSeatsRear', 'MultifunctionSteeringWheel', 'CruiseControl', 'ParkingSensors', 'RearACVents', 'navigationSystem', 'foldableRearSeat', 'smartAccessCardEntry', 'engineStartStopButton', 'additional_features', 'usb_charger', 'central_console_armrest', 'tailgate_ajar', 'gearshift_indicator', 'one_touch_power_operating_window', 'drive_modes', 'adjustable_headrest']
+An example of a single row of Table carcomfortnconveniencefeatures is: [7, 'Standard', 'Standard', 'Standard', '2 Zone', 'Standard', 'Standard', 'Standard', 'Standard', 'Not Available', 'Not Available', 'Standard', 'Standard', 'Front & Rear', 'Standard', 'Standard', '60:40 Split', 'Not Available', 'Not Available', 'Lashing Points 4 in Luggage Compartment<br/>Sun Visor', 'Front', 'Available', 'Available', 'Available', "Driver's Window", '0', 'NaN']
+-------------------------
+-------------------------
+Table Name: carexteriorfeatures
+Table Columns: ['CarVariantId', 'AdjustableHeadlights', 'FogLightsFront', 'FogLightsRear', 'PowerAdjustableExteriorRearViewMirror', 'ManuallyAdjustableExteriorRearViewMirror', 'ElectricFoldingRearViewMirror', 'RainSensingWiper', 'RearWindowWiper', 'RearWindowWasher', 'RearWindowDefogger', 'WheelCovers', 'AlloyWheels', 'IntegratedAntenna', 'TintedGlass', 'RearSpoiler', 'SunRoof', 'MoonRoof', 'OutsideRearViewMirrorTurnIndicators', 'chrome_grille', 'chrome_garnish', 'smoke_headlamps', 'roof_rail', 'additional_features', 'led_drls', 'halogen_headlamps']
+An example of a single row of Table carexteriorfeatures is: [7, 'Standard', 'Not Available', 'Standard', 'Standard', 'Not Available', 'Standard', 'Standard', 'Not Available', 'Not Available', 'Standard', 'Not Available', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', 'Not Available', 'Aluminium Window Trims<br/>Chrome Exhaust Tailpipe Trims<br/>Chrome Front Fog Light Surrounds<br/>Heated Rear Window/n LED Number Plate Light<br/>Exhaust Tailpipe<br/>High Mounted Third Brake Light', 'NaN', 'Not Available']
+-------------------------
+-------------------------
+Table Name: carinteriorfeatures
+Table Columns: ['CarVariantId', 'AirConditioner', 'Heater', 'AdjustableSteeringColumn', 'DigitalOdometer', 'Tachometer', 'ElectronicMultiTripmeter', 'LeatherSeats', 'FabricUpholstery', 'LeatherSteeringWheel', 'GloveCompartment', 'DigitalClock', 'OutsideTemperatureDisplay', 'electric_adjustable_seats', 'driving_experience_control_eco', 'height_adjustable_driver_seat', 'additional_features', 'dual_tone_dashboard', 'ventilated_seats']
+An example of a single row of Table carinteriorfeatures is: [7, 'Available', 'Available', 'Available', 'Available', 'Available', 'Available', 'Available', 'Not Available', 'Available', 'Available', 'Available', 'Available', 'Front', 'Available', 'Available', 'Air Vents in Aluminium Look<br/>Aluminium Interior Elements Glove Compartment, Frame Around The Inside Door Handle, Coin Box, Control Buttons For The Parking Brake<br/>Headlining in Cloth Coat Hook<br/>Front and Rear Floor Mats<br/>Inlays in Optic Titanium Grey<br/>Interior lighting Front and Rear with Delayed Switch Off and Contact Switches On All Doors.Ash Tray/nInterior Mirror With Dipping', 'Not Available', 'Not Available']
+-------------------------
+-------------------------
+Table Name: carentertainmentfeatures
+Table Columns: ['CarVariantId', 'Radio', 'AudioSystemRemoteControl', 'SpeakersFront', 'SpeakersRear', 'usbAndAuxiliaryInput', 'bluetoothConnectivity', 'touch_screen', 'additional_features', 'connectivity', 'internal_storage', 'number_speakers', 'rear_entertainment_system', 'apple_car_play', 'android_auto']
+An example of a single row of Table carentertainmentfeatures is: [7, 'Standard', 'Not Available', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', '17.78 cm Display with High Resolution Graphics<br/>Audi Phone Box With Wireless Charging<br/>Audi Music Interface<br/>3D Map Display', 'SD Card Reader', 'Not Available', 10.0, 'Not Available', 'NaN', 'NaN']
+-------------------------
+-------------------------
+Table Name: cardimension
+Table Columns: ['Length', 'Width', 'Height', 'GroundClearance', 'WheelBase', 'KerbWeight', 'RearHeadroom', 'RearLegroom', 'FrontHeadroom', 'FrontLegroom']
+An example of a single row of Table cardimension is: ['4456mm', '1960mm', '1416mm', '165mm', '2637mm', '1340kg', '924mm', 'NaN', '1006mm', 'NaN']
+-------------------------
+-------------------------
+Table Name: carsafetyfeatures
+Table Columns: ['CarVariantId', 'AntiLockBrakingSystem', 'BrakeAssist', 'CentralLocking', 'ChildSafetyLocks', 'AntiTheftAlarm', 'DriverAirbag', 'PassengerAirbag', 'SideAirbagFront', 'SideAirbagRear', 'XenonHeadlamps', 'HalogenHeadlamps', 'RearSeatBelts', 'VehicleStabilityControlSystem', 'TractionControl', 'AdjustableSeats', 'KeylessEntry', 'TyrePressureMonitor', 'CrashSensor', 'automatic_headlamps', 'ebd', 'advancesafetyfeature', 'follow_me_home_headlamps', 'rear_camera', 'anti_theft_device', 'knee_airbags', 'headsup_display', 'hill_descent_control', 'hill_assist', 'view_360camera', 'sos_emergency_assistance', 'no_of_airbags', 'eletronic_stability_control', 'curtain_airbag']
+An example of a single row of Table carsafetyfeatures is: [7, 'Standard', 'Standard', 'Standard', 'Standard', 'Not Available', 'Standard', 'Standard', 'Standard', 'Not Available', 'Standard', 'Not Available', 'Standard', 'Standard', 'Standard', 'Standard', 'Standard', 'Not Available', 'Standard', 'Standard', 'Standard', 'Anti Theft Wheel Bolts, Space Saving Spare Wheel, Airbag Deactivation, Adaptive Brake Light, Hazard Warning Lights Automatically Activated, Head Level Airbag System For Front and Rear, Anti Slip Regulation, Electronic Stabilisation Control (ESC)/nFirst Aid kit, Tool Kit and Car Jack, Warning Triangle', 'Not Available', 'Standard', 'Standard', 'Available', 'Not Available', 'Not Available', 'Not Available', 'Not Available', 'NaN', 6.0, 'NaN', 'NaN']
+-------------------------
+-------------------------
+Table Name: userreviews
+Table Columns: ['Appearance', 'Comfort', 'Performance', 'Value', 'FuelEconomy', 'safety', 'OverAllSatisfaction', 'overall_rating', 'Pros', 'Cons', 'OtherComments', 'Location']
+An example of a single row of Table userreviews is: [4, 3, 4, 4, 4, 4, 4, 3.833333333, "Good mileage,Good pick up, comfortable,and most important 'active intelligence technology'.", 'No advance security features like Air bags,no CD player', 'BELIEVE ME, ITS ABSOLUTELY A GREAT CAR- IN TERMS OF STYLING, COMFORT, FUEL ECONOMY AS WELL AS ENGINE PERFORMANCE. I WOULD DEFINATELY SUGGEST TO BUY THIS CAR. ONLY ONE NEGATIVE POINT IS THAT, IT HAS A BUMPY RIDE AT THE BACK.......IN CITY CONDITIONS, SAY, AHMEDABAD,MUMBAI, BANGALORE, DELHI, THIS IS A FUN TO DRIVE CAR WITH LEAST EFFORTS AND A POWERFUL ENGINE', 'Pune']
+-------------------------
+-------------------------
+Table Name: address
+Table Columns: ['id_address', 'id_city', 'id_state']
+An example of a single row of Table address is: [1359, 314, 34]
+-------------------------
+-------------------------
+Table Name: dealer_outlet
+Table Columns: ['dealer_name', 'oem_name', 'id_address', 'is_active']
+An example of a single row of Table dealer_outlet is: ['Exclusive Motors', 'Bentley', 8, 1]
+-------------------------
+-------------------------
+Table Name: city
+Table Columns: ['CityId', 'CityName']
+An example of a single row of Table city is: [6, 'East Godavari']
+-------------------------
+-------------------------
+Table Name: state
+Table Columns: ['StateId', 'StateName']
+An example of a single row of Table state is: [5, 'Bihar']
+-------------------------
+-------------------------
+Table Name: expertreviews
+Table Columns: ['model_id', 'variant_overview']
+An example of a single row of Table expertreviews is: ['627', '<p>The third-gen WagonR is available in three variants: L, V and Z. While the base-spec L can only be had with the smaller 1.0-litre engine, the range-topping Z is offered with the new 1.2-litre motor. The mid-spec V variant, on the other hand, is available with both the engine options. &nbsp;&nbsp;&nbsp;</p>']
+-------------------------

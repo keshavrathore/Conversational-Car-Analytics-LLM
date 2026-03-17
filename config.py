@@ -1,0 +1,5 @@
+OPEN_AI_KEY = "abcsd072446d29d2e8ceac98569ea"
+OPEN_AI_BASE = "https://openai-cdo-aics-poc-eus.openai.azure.com/"
+OPEN_AI_VERSION = "2023-09-15-preview"
+OPEN_AI_TYPE = "azure"
+DEPLOYMENT_NAME = "gpt35turbo"
